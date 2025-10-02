@@ -1,0 +1,24 @@
+#include <iostream>
+#include <set>
+using namespace std;
+    void mostrar (set<string> A)
+    {
+        cout<<"{";
+    for (auto elem : A) // itera los elementos del conjunto, uno por uno
+    {   cout<<elem<<", ";
+    }
+        cout<<"}"<<endl;
+    }
+    int main ()
+    {
+        set<string> A;
+        string S;
+        while(S!="salir")
+        {
+            mostrar(A);
+            cout<<"Ingrese elemento :";
+            cin>>S;
+            A.insert(S);
+        }
+     return 0;   
+    }

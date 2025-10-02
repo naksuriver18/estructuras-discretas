@@ -1,0 +1,17 @@
+#include <iostream>
+#include <set>
+using namespace std;
+int main ()
+{
+    set <int> A;
+    A.insert(20);
+    A.insert(10);
+    A.insert(30);
+    A.insert(20);
+    cout<<"{";
+    for (int e : A)
+    {   cout<<e<<", ";
+    }
+    cout<<"}"<<endl;
+    return 0;
+}
